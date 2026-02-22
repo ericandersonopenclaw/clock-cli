@@ -1,0 +1,12 @@
+{
+  "name": "clock-cli",
+  "version": "0.1.0",
+  "description": "Show current time in different timezones",
+  "bin": {
+    "clock": "./clock.js"
+  },
+  "main": "clock.js",
+  "keywords": ["clock", "time", "timezone", "cli"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
